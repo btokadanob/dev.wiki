@@ -2,7 +2,7 @@
 Expert Python Programming
 =========================
 
-:著者: AAA
+:著者: AAAA
 :出版社: HOGEHOGE
 
 TABLE
